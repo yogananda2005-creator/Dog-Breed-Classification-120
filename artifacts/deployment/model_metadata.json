@@ -1,0 +1,71 @@
+{
+  "model_name": "transfer_efficientnetb0",
+  "img_size": 224,
+  "num_classes": 120,
+  "input": "float32 RGB pixels in [0,255], resized (squashed) to img_size x img_size",
+  "selected_by": "validation top-1 accuracy (test set never used for selection)",
+  "validation_metrics": {
+    "model": "transfer_efficientnetb0",
+    "split": "VALIDATION",
+    "top1_accuracy": 0.8614477563052735,
+    "top5_accuracy": 0.9796921061251228,
+    "macro_f1": 0.8583877285170861,
+    "weighted_f1": 0.8608642593420165,
+    "log_loss": 0.530839204788208,
+    "params": 4208411,
+    "size_mb": 35.25,
+    "train_seconds": 14758.5
+  },
+  "test_metrics": {
+    "split": "TEST",
+    "model": "transfer_efficientnetb0",
+    "n_samples": 3062,
+    "top1_accuracy": 0.8514043109079034,
+    "top5_accuracy": 0.980731548007838,
+    "macro_precision": 0.8525481823388482,
+    "macro_recall": 0.847956372949444,
+    "macro_f1": 0.8468007134064768,
+    "weighted_precision": 0.854834484578698,
+    "weighted_recall": 0.8514043109079034,
+    "weighted_f1": 0.8498998075109448,
+    "log_loss": 0.5212353467941284,
+    "ece": 0.046285079467304424
+  },
+  "model_info": {
+    "name": "transfer_efficientnetb0",
+    "type": "transfer_learning",
+    "params": {
+      "backbone": "EfficientNetB0",
+      "dropout": 0.3,
+      "head_lr": 0.001,
+      "finetune_lr": 1e-05,
+      "finetune_layers": 40,
+      "head_epochs": 5,
+      "finetune_epochs": 5,
+      "weights": "imagenet"
+    },
+    "training_seconds": 14758.5,
+    "best_val_accuracy_head": 0.8578447699546814,
+    "best_val_accuracy_finetune": 0.8614477515220642,
+    "best_val_accuracy": 0.8614477515220642,
+    "epochs_run": 10,
+    "total_params": 4208411,
+    "trainable_params": 2193800,
+    "non_trainable_params": 2014611,
+    "model_size_mb": 35.25
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "cpu_count": 12,
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "gpus": [],
+    "in_colab": false,
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "pillow": "13.0.0"
+  },
+  "smoke_test_profile": false
+}

@@ -1,0 +1,89 @@
+# Datasets and archives (never commit data)
+data/
+data_smoke/
+data_smoke_src/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Generated artifacts (models, checkpoints, caches, predictions)
+artifacts/*
+!artifacts/.gitkeep
+artifacts_smoke/
+*.keras
+*.h5
+*.hdf5
+*.tflite
+*.onnx
+*.pb
+*.ckpt
+*.npy
+*.npz
+
+# Generated reports: regenerate by running the notebook (keep the folder)
+reports/*
+!reports/.gitkeep
+reports_smoke/
+
+# Python / notebooks / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+kaggle.json
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Dataset
+data/
+dataset/
+datasets/
+dog-breed-120/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Training outputs
+artifacts/
+!artifacts/
+artifacts/*
+!artifacts/deployment/
+artifacts/deployment/*
+!artifacts/deployment/model.keras
+!artifacts/deployment/class_mapping.json
+!artifacts/deployment/model_metadata.json
+!artifacts/deployment/training_config.json
+.pytest-validation-tmp/
+.pytest-validation-tmp/
